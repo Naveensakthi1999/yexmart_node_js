@@ -1,0 +1,51 @@
+{
+  "name": "renuga_paint_react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:dev": "sequelize db:drop --env development & sequelize  db:create --env development & sequelize  db:migrate --env development --debug",
+    "db:test": "sequelize db:drop --env test & sequelize db:create --env test & sequelize db:migrate --env test --debug",
+    "db:prod": "sequelize db:drop --env production & sequelize db:create --env production & sequelize db:migrate --env production --debug",
+    "db:local": "sequelize db:drop --env local & sequelize db:create --env local & sequelize db:migrate --env local --debug",
+    "seed:dev": "sequelize db:seed:undo:all --env development & sequelize db:seed:all --env development --debug",
+    "seed:test": "sequelize db:seed:undo:all --env test & sequelize db:seed:all --env test --debug",
+    "seed:prod": "sequelize db:seed:undo:all --env production & sequelize db:seed:all --env production --debug",
+    "seed:local": "sequelize db:seed:undo:all --env local & sequelize db:seed:all --env local --debug"
+  },
+  "keywords": [
+    "namma_soththu"
+  ],
+  "author": "kelaxa",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.2",
+    "express": "^4.18.2",
+    "firebase-admin": "^13.6.0",
+    "fs": "^0.0.1-security",
+    "google-auth-library": "^9.15.1",
+    "jsbarcode": "^3.11.6",
+    "jsonwebtoken": "^9.0.2",
+    "jszip": "^3.10.1",
+    "lodash": "^4.17.21",
+    "moment": "^2.30.1",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.1",
+    "nodemailer": "^6.9.9",
+    "nodemon": "^3.1.0",
+    "path": "^0.12.7",
+    "process": "^0.11.10",
+    "qrcode": "^1.5.3",
+    "sequelize": "^6.37.3",
+    "unique-string-generator": "^1.1.1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "sequelize-cli": "^6.6.2"
+  }
+}
